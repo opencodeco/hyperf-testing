@@ -45,5 +45,20 @@
         "branch-alias": {
             "dev-master": "3.1-dev"
         }
+    },
+    "repositories": {
+        "opencodeco": {
+            "type": "composer",
+            "url": "https://composer.opencodeco.dev"
+        }
+    },
+    "scripts": {
+        "test": "./co-phpunit --exclude-group NonCoroutine"
+    },
+    "require-dev": {
+        "mockery/mockery": "^1.6",
+        "hyperf/di": "^3.1",
+        "swoole/ide-helper": "^5.1",
+        "hyperf/config": "^3.1"
     }
 }

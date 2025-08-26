@@ -68,6 +68,7 @@ if (!defined('PHPUNIT_COMPOSER_INSTALL')) {
         require $prepend;
     }
 })();
+! defined('BASE_PATH') && define('BASE_PATH', dirname(__DIR__, 1));
 require PHPUNIT_COMPOSER_INSTALL;
 $code = 0;
 Swoole\Coroutine::set(['hook_flags' => SWOOLE_HOOK_ALL, 'exit_condition' => function () {
